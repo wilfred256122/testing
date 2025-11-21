@@ -1,0 +1,28 @@
+
+
+.navbar {
+    background-color: #020000;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0%;
+ 
+}
+.navbar ol {
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+.navbar li {
+    list-style: none;
+    text-decoration: none;
+}
+.navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: x-large;
+     border-radius: 4px;
+}
